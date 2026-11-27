@@ -1,0 +1,15 @@
+# Environments & Secrets
+.env
+venv/
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated runtime artifacts
+reports/
+logs/
+*.db
+research_output.txt
